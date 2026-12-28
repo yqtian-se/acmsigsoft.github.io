@@ -118,11 +118,6 @@ title = "SIGSOFT Executive Committee"
     http://researchweb.iiit.ac.in/~sridhar_ch
     ch@iittp.ac.in
 
-#### Digital Learning Co-Chair: Andrew Begel
-
-    Carnegie Mellon University, USA
-    abegel@andrew.cmu.edu
-
 #### CAPS Co-Chair: Istvan David
 
     McMaster University, Canada
